@@ -1,32 +1,32 @@
 {
   "eurusd": {
-    "side": "below",
-    "last_close": 1.080965,
-    "last_ema200": 1.0810975368160165,
-    "last_updated": "2026-12-04T09:15:56.702004+00:00"
+    "side": "above",
+    "last_close": 1.082725,
+    "last_ema200": 1.0819275491377771,
+    "last_updated": "2026-12-04T18:01:42.835195+00:00"
   },
   "gbpusd": {
-    "side": "below",
-    "last_close": 1.29335,
-    "last_ema200": 1.295579176840755,
-    "last_updated": "2026-12-04T09:15:56.879467+00:00"
+    "side": "above",
+    "last_close": 1.29915,
+    "last_ema200": 1.2969714660501825,
+    "last_updated": "2026-12-04T18:01:43.008957+00:00"
   },
   "xauusd": {
-    "side": "below",
-    "last_close": 3636.78,
-    "last_ema200": 3691.376741002755,
-    "last_updated": "2026-12-04T09:15:57.065603+00:00"
+    "side": "above",
+    "last_close": 3761.78,
+    "last_ema200": 3702.556974037097,
+    "last_updated": "2026-12-04T18:01:43.198939+00:00"
   },
   "usdjpy": {
-    "side": "above",
-    "last_close": 161.0295,
-    "last_ema200": 160.88084741118172,
-    "last_updated": "2026-12-04T09:15:57.227159+00:00"
+    "side": "below",
+    "last_close": 160.6705,
+    "last_ema200": 160.79910945122276,
+    "last_updated": "2026-12-04T18:01:43.389674+00:00"
   },
   "btcusd": {
     "side": "below",
-    "last_close": 50779.29536069289,
-    "last_ema200": 52007.64758425382,
-    "last_updated": "2026-12-04T09:15:57.401342+00:00"
+    "last_close": 49535.67414950564,
+    "last_ema200": 51438.38382506201,
+    "last_updated": "2026-12-04T18:01:43.611743+00:00"
   }
 }
