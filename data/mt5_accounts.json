@@ -1,11 +1,11 @@
 {
   "ForexTesting": {
-    "balance": 10331.67,
-    "equity": 10322.59,
-    "gain_pct": 3.32,
+    "balance": 10335.31,
+    "equity": 10335.31,
+    "gain_pct": 3.36,
     "drawdown_pct": 0.52,
     "demo": true,
-    "last_updated": "2026-12-11T11:20:52.218212+00:00"
+    "last_updated": "2026-12-12T04:58:03.814288+00:00"
   },
   "vfc": {
     "balance": 100000.0,
@@ -13,6 +13,6 @@
     "gain_pct": 0.0,
     "drawdown_pct": 0.0,
     "demo": true,
-    "last_updated": "2026-12-11T11:20:52.218212+00:00"
+    "last_updated": "2026-12-12T04:58:03.814288+00:00"
   }
 }
