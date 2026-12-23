@@ -5,7 +5,7 @@
     "gain_pct": 3.36,
     "drawdown_pct": 0.52,
     "demo": true,
-    "last_updated": "2026-12-22T21:47:56.952550+00:00"
+    "last_updated": "2026-12-23T01:55:50.384904+00:00"
   },
   "vfc": {
     "balance": 100000.0,
@@ -13,6 +13,6 @@
     "gain_pct": 0.0,
     "drawdown_pct": 0.0,
     "demo": true,
-    "last_updated": "2026-12-22T21:47:56.952550+00:00"
+    "last_updated": "2026-12-23T01:55:50.384904+00:00"
   }
 }
