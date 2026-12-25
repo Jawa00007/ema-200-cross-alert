@@ -1,9 +1,9 @@
 {
   "eurusd": {
     "side": "above",
-    "last_close": 1.070425,
-    "last_ema200": 1.069661030777868,
-    "last_updated": "2026-12-24T20:03:56.759448+00:00"
+    "last_close": 1.07052,
+    "last_ema200": 1.07052,
+    "last_updated": "2026-12-25T00:03:29.563504+00:00"
   },
   "gbpusd": {
     "side": "above",
@@ -19,14 +19,14 @@
   },
   "usdjpy": {
     "side": "above",
-    "last_close": 161.935,
-    "last_ema200": 161.90150927416317,
-    "last_updated": "2026-12-24T20:03:57.059011+00:00"
+    "last_close": 161.955,
+    "last_ema200": 161.955,
+    "last_updated": "2026-12-25T00:03:29.850828+00:00"
   },
   "btcusd": {
-    "side": "below",
-    "last_close": 48329.302556141476,
-    "last_ema200": 48436.90368404045,
-    "last_updated": "2026-12-24T20:03:57.153193+00:00"
+    "side": "above",
+    "last_close": 49112.05623002112,
+    "last_ema200": 49112.05623002112,
+    "last_updated": "2026-12-25T00:03:29.992494+00:00"
   }
 }
